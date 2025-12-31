@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dice game strategies, bankroll management, and probability analysis">
+    <title>Strategies - Affiliate Gaming Platform</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">🎲</div>
+                <span>AffiliateGaming</span>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="../index.html" data-i18n="nav.home"></a></li>
+                    <li><a href="about.html" data-i18n="nav.about"></a></li>
+                    <li><a href="guide.html" data-i18n="nav.guide"></a></li>
+                    <li><a href="strategy.html" class="active" data-i18n="nav.strategy"></a></li>
+                    <li><a href="promotions.html" data-i18n="nav.promotions"></a></li>
+                    <li><a href="affiliate.html" data-i18n="nav.affiliate"></a></li>
+                </ul>
+            </nav>
+
+            <div class="header-controls">
+                <div class="language-selector">
+                    <button class="lang-button">
+                        <i class="fas fa-globe"></i>
+                        <span id="current-lang">EN</span>
+                    </button>
+                    <ul class="lang-dropdown">
+                        <li data-lang="en"><i class="fas fa-check"></i> English</li>
+                        <li data-lang="vi"><i class="fas fa-check"></i> Tiếng Việt</li>
+                        <li data-lang="zh"><i class="fas fa-check"></i> 中文</li>
+                        <li data-lang="ja"><i class="fas fa-check"></i> 日本語</li>
+                        <li data-lang="ko"><i class="fas fa-check"></i> 한국어</li>
+                    </ul>
+                </div>
+            </div>
+
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE HERO -->
+        <section class="hero">
+            <div class="container">
+                <h1 data-i18n="strategy.title" class="animation-fade-in">Playing Strategies & Risk Management</h1>
+                <p style="text-align: center; font-size: 1.2rem; margin-top: 20px; color: var(--primary);">
+                    Learn proven strategies to maximize profits while minimizing risk
+                </p>
+            </div>
+        </section>
+
+        <!-- STRATEGIES SECTION -->
+        <section class="guide-section">
+            <div class="container">
+                <h2 class="text-center">Popular Betting Strategies</h2>
+
+                <div class="strategy-grid">
+                    <div class="strategy-card animation-fade-in">
+                        <h4 data-i18n="strategy.martingale">Martingale Strategy</h4>
+                        <p data-i18n="strategy.martingale.desc">Double your bet after each loss. Riskier but has potential for quick profits.</p>
+
+                        <h5>How It Works</h5>
+                        <ul class="guide-list">
+                            <li>Start with your base unit (e.g., $1)</li>
+                            <li>If you lose, double your bet to $2</li>
+                            <li>If you lose again, bet $4</li>
+                            <li>Continue until you win</li>
+                            <li>Reset to base unit after a win</li>
+                        </ul>
+
+                        <h5>Example</h5>
+                        <ul class="guide-list">
+                            <li>Bet $1, lose → Loss: -$1</li>
+                            <li>Bet $2, lose → Loss: -$3 total</li>
+                            <li>Bet $4, win → Profit: +$1</li>
+                            <li>Back to $1 base unit</li>
+                        </ul>
+
+                        <div class="risk-level risk-high">⚠️ High Risk</div>
+                    </div>
+
+                    <div class="strategy-card animation-fade-in">
+                        <h4 data-i18n="strategy.paroli">Paroli Strategy</h4>
+                        <p data-i18n="strategy.paroli.desc">Double your bet after each win. Safer and suitable for beginners.</p>
+
+                        <h5>How It Works</h5>
+                        <ul class="guide-list">
+                            <li>Start with your base unit (e.g., $1)</li>
+                            <li>If you win, double your bet to $2</li>
+                            <li>If you win again, bet $4</li>
+                            <li>Take profits after 3 consecutive wins</li>
+                            <li>Reset to base unit and repeat</li>
+                        </ul>
+
+                        <h5>Example</h5>
+                        <ul class="guide-list">
+                            <li>Bet $1, win → Profit: +$1</li>
+                            <li>Bet $2, win → Profit: +$3 total</li>
+                            <li>Bet $4, win → Profit: +$7 total</li>
+                            <li>Reset and repeat</li>
+                        </ul>
+
+                        <div class="risk-level risk-low">✓ Low Risk</div>
+                    </div>
+
+                    <div class="strategy-card animation-fade-in">
+                        <h4>Flat Betting Strategy</h4>
+                        <p>Bet the same amount every time, regardless of wins or losses.</p>
+
+                        <h5>How It Works</h5>
+                        <ul class="guide-list">
+                            <li>Decide your unit (e.g., $1)</li>
+                            <li>Always bet exactly $1</li>
+                            <li>Never increase or decrease</li>
+                            <li>Focus on consistency</li>
+                        </ul>
+
+                        <h5>Advantages</h5>
+                        <ul class="guide-list">
+                            <li>Predictable bankroll management</li>
+                            <li>No emotional betting increases</li>
+                            <li>Easy to track statistics</li>
+                            <li>Good for beginners</li>
+                        </ul>
+
+                        <div class="risk-level risk-low">✓ Low Risk</div>
+                    </div>
+
+                    <div class="strategy-card animation-fade-in">
+                        <h4>Fibonacci Strategy</h4>
+                        <p>Use the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13...) for your bets.</p>
+
+                        <h5>How It Works</h5>
+                        <ul class="guide-list">
+                            <li>Start with 1 unit</li>
+                            <li>Move forward after a loss</li>
+                            <li>Move back two steps after a win</li>
+                            <li>Continue the sequence</li>
+                        </ul>
+
+                        <h5>Advantages</h5>
+                        <ul class="guide-list">
+                            <li>More gradual bet increases</li>
+                            <li>Less dramatic losses than Martingale</li>
+                            <li>Mathematically interesting</li>
+                        </ul>
+
+                        <div class="risk-level risk-medium">~ Medium Risk</div>
+                    </div>
+
+                    <div class="strategy-card animation-fade-in">
+                        <h4>Fixed Profit Strategy</h4>
+                        <p>Adjust bets to win a fixed profit amount each time.</p>
+
+                        <h5>How It Works</h5>
+                        <ul class="guide-list">
+                            <li>Set your profit goal ($10/day)</li>
+                            <li>Calculate bet to win that amount</li>
+                            <li>If you lose, increase bet slightly</li>
+                            <li>Stop when you hit your goal</li>
+                        </ul>
+
+                        <h5>Example</h5>
+                        <ul class="guide-list">
+                            <li>Goal: Win $10 today</li>
+                            <li>Bet $10 at 2x odds</li>
+                            <li>Win $10 (your goal) → Stop</li>
+                            <li>Or lose → Bet $20 at 2x odds</li>
+                        </ul>
+
+                        <div class="risk-level risk-medium">~ Medium Risk</div>
+                    </div>
+
+                    <div class="strategy-card animation-fade-in">
+                        <h4>Trend Following</h4>
+                        <p>Place bets based on perceived trends or patterns.</p>
+
+                        <h5>Important Disclaimer</h5>
+                        <p style="color: var(--danger); font-weight: 600;">⚠️ Past results do NOT predict future results. Each roll is independent and random.</p>
+
+                        <h5>What NOT to Do</h5>
+                        <ul class="guide-list">
+                            <li>Believe streaks continue</li>
+                            <li>Chase losses based on patterns</li>
+                            <li>Increase bets on "hot" runs</li>
+                            <li>Use "lucky" numbers consistently</li>
+                        </ul>
+
+                        <div class="risk-level risk-high">⚠️ High Risk</div>
+                    </div>
+                </div>
+
+                <div class="guide-content" style="margin-top: 50px;">
+                    <h2>⚠️ Critical Strategy Warning</h2>
+                    <p><strong>No strategy guarantees wins.</strong> All strategies have risks. Important points:</p>
+                    <ul class="guide-list">
+                        <li>❌ <strong>No system beats the house edge</strong> - Mathematically impossible</li>
+                        <li>❌ <strong>Streaks don't continue</strong> - Each roll is independent</li>
+                        <li>❌ <strong>You will lose money eventually</strong> - The odds favor the platform</li>
+                        <li>✅ <strong>Strategies help manage losses</strong> - Not eliminate them</li>
+                        <li>✅ <strong>Emotional control matters</strong> - Stick to your plan</li>
+                        <li>✅ <strong>Profit-taking is key</strong> - Don't let wins disappear</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROBABILITY SECTION -->
+        <section class="light guide-section">
+            <div class="container">
+                <h2 class="text-center" data-i18n="strategy.probability">Probability Analysis</h2>
+                <p style="text-align: center;">Understanding the math behind dice games</p>
+
+                <div class="guide-content">
+                    <h3>Basic Dice Probabilities</h3>
+                    <p>On a standard Dice game (1-100):</p>
+                    <ul class="guide-list">
+                        <li>Probability of rolling above 50: 50%</li>
+                        <li>Probability of rolling above 90: 10%</li>
+                        <li>Probability of rolling above 95: 5%</li>
+                        <li>Probability of winning a 2x bet (50%+): ~49% (house takes 2%)</li>
+                    </ul>
+                </div>
+
+                <div class="guide-content">
+                    <h3>Expected Value</h3>
+                    <p>Every bet has an expected value (EV). This tells you what you'll make/lose on average:</p>
+                    <ul class="guide-list">
+                        <li><strong>Positive EV:</strong> You'll make money on average (rare/impossible in casino games)</li>
+                        <li><strong>Negative EV:</strong> You'll lose money on average (all casino games have this)</li>
+                        <li><strong>House Edge:</strong> The amount the casino expects to profit per bet</li>
+                    </ul>
+                </div>
+
+                <div class="guide-content">
+                    <h3>Variance & Volatility</h3>
+                    <ul class="guide-list">
+                        <li><strong>High Variance:</strong> Big wins and big losses (exciting but risky)</li>
+                        <li><strong>Low Variance:</strong> Small consistent wins/losses (boring but stable)</li>
+                        <li>Your winning/losing sessions depend heavily on variance</li>
+                        <li>Variance is why some sessions you win big, others you lose</li>
+                    </ul>
+                </div>
+
+                <div class="guide-content">
+                    <h3 style="color: var(--danger);">The Gambler's Fallacy</h3>
+                    <p><strong>This is the biggest mathematical mistake people make:</strong></p>
+                    <p>"If I've lost 5 times in a row, I'm 'due' for a win."</p>
+                    <p>This is FALSE. Each roll is completely independent. Previous results have NO effect on the next roll.</p>
+                    <ul class="guide-list">
+                        <li>Flipping a coin and getting heads 10 times doesn't mean tails is "due"</li>
+                        <li>The next flip is still 50/50</li>
+                        <li>This mistake leads to chasing losses (very dangerous)</li>
+                    </ul>
+                </div>
+
+                <div class="guide-content">
+                    <h3>The Law of Large Numbers</h3>
+                    <p>The more you play, the closer your results approach the mathematical expectation.</p>
+                    <p><strong>This means:</strong> If you play 1000 times, your losses will be close to what the house edge predicts.</p>
+                    <ul class="guide-list">
+                        <li>Short term: Anything can happen (you might win big)</li>
+                        <li>Long term: The house edge catches up (you'll lose overall)</li>
+                        <li>Your goal: Win and leave before the law of large numbers catches up</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIMITS SECTION -->
+        <section class="guide-section">
+            <div class="container">
+                <h2 class="text-center" data-i18n="strategy.limits">Setting Your Limits</h2>
+
+                <div class="grid grid-3">
+                    <div class="card animation-fade-in">
+                        <h3>💰 Budget Limits</h3>
+                        <ul class="guide-list">
+                            <li>Daily limit: Max you'll spend</li>
+                            <li>Weekly limit: Total per week</li>
+                            <li>Monthly limit: Total per month</li>
+                            <li>Session limit: Stop after 1-2 hours</li>
+                        </ul>
+                    </div>
+
+                    <div class="card animation-fade-in">
+                        <h3>🎯 Profit Targets</h3>
+                        <ul class="guide-list">
+                            <li>Daily target: e.g., 10-20% profit</li>
+                            <li>Session target: Set a profit goal</li>
+                            <li>Withdrawal plan: Take profits regularly</li>
+                            <li>Never reinvest all winnings</li>
+                        </ul>
+                    </div>
+
+                    <div class="card animation-fade-in">
+                        <h3>📉 Loss Limits</h3>
+                        <ul class="guide-list">
+                            <li>Stop-loss: Exit point when down X amount</li>
+                            <li>Session limit: Leave after big loss</li>
+                            <li>Never chase losses</li>
+                            <li>Accept losing days gracefully</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="guide-content" style="margin-top: 40px;">
+                    <h3>Setting Realistic Limits</h3>
+                    <p>Example for a $100 bankroll:</p>
+                    <ul class="guide-list">
+                        <li>Daily budget: $10 (10% of bankroll)</li>
+                        <li>Profit target: Make $5-10 and stop</li>
+                        <li>Stop-loss: If down $5, leave for the day</li>
+                        <li>Session length: 30-60 minutes</li>
+                        <li>Bet unit: $0.50-$1.00</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="cta-section">
+            <div class="container text-center">
+                <h2>Start Your Journey</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 30px;">Ready to begin? Learn more about our affiliate partners</p>
+                <a href="affiliate.html" class="btn btn-secondary btn-lg animation-glow">
+                    <i class="fas fa-arrow-right"></i> View Affiliate Programs
+                </a>
+            </div>
+        </section>
+
+        <!-- FINAL WARNING -->
+        <section class="light guide-section">
+            <div class="container">
+                <div class="responsible-content">
+                    <h2 class="text-center" style="margin-top: 0;">📌 Final Reminder</h2>
+                    <p><strong>Remember:</strong></p>
+                    <ul>
+                        <li>Dice games are games of chance, not skill</li>
+                        <li>The house always has a mathematical edge</li>
+                        <li>No strategy can overcome this edge</li>
+                        <li>You WILL lose money if you play long enough</li>
+                        <li>Only play with entertainment money</li>
+                        <li>Set limits and stick to them</li>
+                        <li>Seek help if gaming becomes a problem</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="newsletter-section">
+                <h3 data-i18n="footer.newsletter">Đăng Ký Nhận Tin Tức</h3>
+                <p>Get strategy tips and latest updates</p>
+                <form class="newsletter-form">
+                    <input type="email" data-i18n-placeholder="form.email" placeholder="Email" required>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Subscribe</button>
+                </form>
+            </div>
+
+            <div class="responsible-gaming">
+                <strong>⚠️ Responsible Gaming:</strong> These strategies do not guarantee wins. Gamble responsibly.
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="guide.html"><i class="fas fa-arrow-right"></i> Game Guide</a></li>
+                        <li><a href="about.html"><i class="fas fa-arrow-right"></i> Registration</a></li>
+                        <li><a href="strategy.html"><i class="fas fa-arrow-right"></i> Strategies</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Platforms</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-arrow-right"></i> Bitsler</a></li>
+                        <li><a href="#"><i class="fas fa-arrow-right"></i> Betfury</a></li>
+                        <li><a href="#"><i class="fas fa-arrow-right"></i> BC.Game</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-arrow-right"></i> Privacy Policy</a></li>
+                        <li><a href="#"><i class="fas fa-arrow-right"></i> Terms of Use</a></li>
+                        <li><a href="#"><i class="fas fa-arrow-right"></i> Cookie Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer.follow">Theo Dõi Chúng Tôi</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2025 Affiliate Gaming. All rights reserved.</p>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Responsible Gaming</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
